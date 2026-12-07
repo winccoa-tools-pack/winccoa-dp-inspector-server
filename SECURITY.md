@@ -1,13 +1,11 @@
-﻿# Security Policy
+# Security Policy
 
 If you discover a security vulnerability in any project within the WinCC OA Tools Pack, thank you for reporting it responsibly.
 
 ## Reporting
 
-- **Preferred:** Open a confidential report by emailing <mailto:security@winccoa-tools-pack.example> (replace with your org email) with a clear subject and steps to reproduce. Attach logs, versions and an impact assessment if available.
-- **Alternative:** If you cannot email, create a new issue labeled `security` in this repository. Note that private or restricted issues require organization settings; maintainers will triage and move sensitive details to a private channel if needed.
-
-**Important:** Replace the placeholder email address `<security@winccoa-tools-pack.example>` with your real security contact before publishing this repository or copying this `SECURITY.md` into other projects.
+- **Preferred:** Open a private vulnerability report under the repository's **Security** tab via **Private vulnerability reporting** or **Report a vulnerability**. Include clear reproduction steps, versions and an impact assessment.
+- **Alternative:** Open a new issue labeled `security` only when private reporting is unavailable. Do not include secrets or exploit details in a public issue.
 
 ## Response policy
 
